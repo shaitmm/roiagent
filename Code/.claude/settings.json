@@ -1,0 +1,9 @@
+{
+  "sandbox": {
+    "network": {
+      "allowedDomains": [
+        "172.28.14.50:8086"
+      ]
+    }
+  }
+}

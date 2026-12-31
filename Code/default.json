@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": 2,
+  "inference": {
+    "provider": "gateway",
+    "baseUrl": "https://cloud.infini-ai.com/maas",
+    "credential": {
+      "kind": "static",
+      "apiKey": "sk-bimrwx36ukh5pmzu"
+    }
+  },
+  "models": {
+    "alwaysStartWithDefault": true
+  },
+  "workspace": {
+    "allowedFolders": [
+      {
+        "path": "/Users/ms/Downloads/Infinigence/ai/ROIAgent/Code",
+        "isDefaultSelected": false
+      }
+    ]
+  },
+  "coworkEgressAllowedHosts": [
+    "172.28.14.50",
+    "downloads.claude.ai",
+    "api.anthropic.com",
+    "claude.ai",
+    "gitlab.infini-ai.com"
+  ],
+  "coworkEgressStrict": false
+}
